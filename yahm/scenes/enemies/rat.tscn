@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://ciccv5otdt8ul"]
+
+[ext_resource type="Script" uid="uid://bp2m6cm2xf0so" path="res://scripts/enemies/EnemyController.gd" id="1"]
+[ext_resource type="Script" uid="uid://l7y6m4p1etg0" path="res://scripts/core/OneHitHealth.gd" id="2"]
+[ext_resource type="Script" uid="uid://pibyyqschc8f" path="res://scripts/core/Hitbox.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://chdq8gru6hc5w" path="res://assets/sprites/entities/rat.png" id="4_orb1r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 16.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(38, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6756y"]
+atlas = ExtResource("4_orb1r")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fxid1"]
+atlas = ExtResource("4_orb1r")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ohayx"]
+atlas = ExtResource("4_orb1r")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rl5i1"]
+atlas = ExtResource("4_orb1r")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t1pi2"]
+atlas = ExtResource("4_orb1r")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fffwg"]
+atlas = ExtResource("4_orb1r")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1sq4d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6756y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fxid1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ohayx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rl5i1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t1pi2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fffwg")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=363325152 groups=["enemies"]]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1")
+move_speed = 630.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=100960600]
+shape = SubResource("CircleShape2D_1")
+
+[node name="BodyVisual" type="Polygon2D" parent="." unique_id=298560924]
+visible = false
+color = Color(1, 0.22, 0.18, 1)
+polygon = PackedVector2Array(-14, -12, -14, 12, 18, 0)
+
+[node name="OneHitHealth" type="Node" parent="." unique_id=454948969]
+script = ExtResource("2")
+
+[node name="AttackHitbox" type="Area2D" parent="." unique_id=1620366501]
+position = Vector2(28, 0)
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("3")
+target_groups = Array[StringName]([&"player"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=1494010053]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1006442226]
+sprite_frames = SubResource("SpriteFrames_1sq4d")
+flip_h = true

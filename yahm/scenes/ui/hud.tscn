@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://xy7lbx6e224g"]
+
+[ext_resource type="Script" uid="uid://bms5oxernqt5f" path="res://scripts/ui/HUD.gd" id="1"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1119034967]
+script = ExtResource("1")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1067538664]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=103397598]
+layout_mode = 2
+
+[node name="AmmoLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=958529181]
+layout_mode = 2
+text = "Ammo: 8/8"
+
+[node name="EnemiesLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=685010831]
+layout_mode = 2
+text = "Enemies: 0"
+
+[node name="ParryLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=76200878]
+layout_mode = 2
+text = "Parries: 3/3"
+
+[node name="ScoreLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=932976439]
+layout_mode = 2
+text = "Score: 0"
+
+[node name="MultiplierLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1751870868]
+layout_mode = 2
+text = "Multiplier: x1"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1948305480]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MessageLabel" type="Label" parent="CenterContainer" unique_id=1016411617]
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,8 @@
+res://scenes/enemies/enemy.tscn::9cf25ba9e33bf13304afb06b204aec17::1782017392::res://.godot/exported/133200997/export-d496fb4024c05fbba0fd73b9befafeea-enemy.scn
+res://scenes/enemies/rat.tscn::f60bffc813d01ac4aa3f956d4013d9b1::1782015594::res://.godot/exported/133200997/export-98ad958232603c92c13818762b2b725b-rat.scn
+res://scenes/levels/level_1.tscn::4d54050d027349b5531ea5dedcd2f0be::1782017708::res://.godot/exported/133200997/export-446b1ed11cc7129b20b35ff4df2b3752-level_1.scn
+res://scenes/player/player.tscn::7e923c418b6aafa80681b5b32aeb18d6::1782017572::res://.godot/exported/133200997/export-c2c62cb8c73458cd122faf659769dc80-player.scn
+res://scenes/ui/hud.tscn::758a798c07c5c0165d352b883ce9b163::1782017071::res://.godot/exported/133200997/export-f26fe175837e58804f1c48b99041ac16-hud.scn
+res://scenes/ui/main_menu.tscn::59c84c5f78978624cc678f4e6b8fd2ce::1782016387::res://.godot/exported/133200997/export-79dd3ab530fc0aed4f9ba21f09ab2efd-main_menu.scn
+res://scenes/ui/pausemenu.tscn::bf79c50205a31d75dda3b4307ef086f4::1782014265::res://.godot/exported/133200997/export-fdfef7d125281aca387b8ba64787ee32-pausemenu.scn
+res://scenes/weapons/bullet.tscn::690d54b3789afc0dd34f5e190b63f95f::1782014228::res://.godot/exported/133200997/export-d246738aaf33f3c7303b9de79b75d22a-bullet.scn

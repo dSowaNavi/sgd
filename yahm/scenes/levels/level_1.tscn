@@ -1,0 +1,302 @@
+[gd_scene format=3 uid="uid://c7wtr8yshs7p4"]
+
+[ext_resource type="PackedScene" uid="uid://p35nu5qgdrom" path="res://scenes/player/player.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cl6q3nea6ceu1" path="res://scenes/enemies/enemy.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://xy7lbx6e224g" path="res://scenes/ui/hud.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pausemenu.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://ciccv5otdt8ul" path="res://scenes/enemies/rat.tscn" id="4_oc4kc"]
+[ext_resource type="Script" uid="uid://ridtboeu6l14" path="res://scripts/levels/LevelController.gd" id="5"]
+[ext_resource type="Script" uid="uid://cdjly035ub12i" path="res://scripts/levels/ExitZone.gd" id="6"]
+
+[sub_resource type="RectangleShape2D" id="WallH"]
+size = Vector2(1400, 32)
+
+[sub_resource type="RectangleShape2D" id="WallV"]
+size = Vector2(32, 900)
+
+[sub_resource type="RectangleShape2D" id="Room1TopShape"]
+size = Vector2(300, 32)
+
+[sub_resource type="RectangleShape2D" id="Room1LeftShape"]
+size = Vector2(32, 240)
+
+[sub_resource type="RectangleShape2D" id="Room1RightShape"]
+size = Vector2(32, 240)
+
+[sub_resource type="RectangleShape2D" id="Room1BottomLShape"]
+size = Vector2(120, 32)
+
+[sub_resource type="RectangleShape2D" id="Room1BottomRShape"]
+size = Vector2(120, 32)
+
+[sub_resource type="RectangleShape2D" id="CenterBlockShape"]
+size = Vector2(250, 32)
+
+[sub_resource type="RectangleShape2D" id="CenterBlock2Shape"]
+size = Vector2(250, 32)
+
+[sub_resource type="RectangleShape2D" id="CenterLeftShape"]
+size = Vector2(32, 160)
+
+[sub_resource type="RectangleShape2D" id="CenterRightShape"]
+size = Vector2(32, 160)
+
+[sub_resource type="RectangleShape2D" id="RightRoomTopShape"]
+size = Vector2(260, 32)
+
+[sub_resource type="RectangleShape2D" id="RightRoomLeftShape"]
+size = Vector2(32, 260)
+
+[sub_resource type="RectangleShape2D" id="RightRoomBottomShape"]
+size = Vector2(260, 32)
+
+[sub_resource type="RectangleShape2D" id="BottomRoomTopShape"]
+size = Vector2(260, 32)
+
+[sub_resource type="RectangleShape2D" id="BottomRoomLeftShape"]
+size = Vector2(32, 180)
+
+[sub_resource type="RectangleShape2D" id="BottomRoomRightShape"]
+size = Vector2(32, 180)
+
+[sub_resource type="RectangleShape2D" id="SmallCoverShape"]
+size = Vector2(170, 32)
+
+[sub_resource type="RectangleShape2D" id="SmallCover2Shape"]
+size = Vector2(32, 150)
+
+[sub_resource type="RectangleShape2D" id="ExitShape"]
+size = Vector2(96, 96)
+
+[node name="Level1" type="Node2D" unique_id=745823050]
+
+[node name="Floor" type="ColorRect" parent="." unique_id=1097702225]
+color = Color(0.16, 0.16, 0.16, 1)
+
+[node name="Walls" type="StaticBody2D" parent="." unique_id=1682957435 groups=["world"]]
+collision_mask = 14
+
+[node name="Top" type="CollisionShape2D" parent="Walls" unique_id=1714799569]
+position = Vector2(1, -513)
+shape = SubResource("WallH")
+
+[node name="Bottom" type="CollisionShape2D" parent="Walls" unique_id=1112477798]
+position = Vector2(0, 450)
+shape = SubResource("WallH")
+
+[node name="Left" type="CollisionShape2D" parent="Walls" unique_id=874558508]
+position = Vector2(-700, 0)
+shape = SubResource("WallV")
+
+[node name="Right" type="CollisionShape2D" parent="Walls" unique_id=897321242]
+position = Vector2(700, 0)
+shape = SubResource("WallV")
+
+[node name="TopVisual" type="Polygon2D" parent="Walls" unique_id=138709494]
+color = Color(0.42, 0.42, 0.42, 1)
+polygon = PackedVector2Array(-700, -466, 700, -466, 700, -434, -700, -434)
+
+[node name="BottomVisual" type="Polygon2D" parent="Walls" unique_id=394125623]
+color = Color(0.42, 0.42, 0.42, 1)
+polygon = PackedVector2Array(-700, 434, 700, 434, 700, 466, -700, 466)
+
+[node name="LeftVisual" type="Polygon2D" parent="Walls" unique_id=1668634040]
+color = Color(0.42, 0.42, 0.42, 1)
+polygon = PackedVector2Array(-716, -450, -684, -450, -684, 450, -716, 450)
+
+[node name="RightVisual" type="Polygon2D" parent="Walls" unique_id=1783819613]
+color = Color(0.42, 0.42, 0.42, 1)
+polygon = PackedVector2Array(684, -450, 716, -450, 716, 450, 684, 450)
+
+[node name="Room1Top" type="CollisionShape2D" parent="Walls" unique_id=666780906]
+position = Vector2(-390, -240)
+shape = SubResource("Room1TopShape")
+
+[node name="Room1TopVisual" type="Polygon2D" parent="Walls" unique_id=244435300]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-540, -256, -240, -256, -240, -224, -540, -224)
+
+[node name="Room1Left" type="CollisionShape2D" parent="Walls" unique_id=1861892885]
+position = Vector2(-540, -120)
+shape = SubResource("Room1LeftShape")
+
+[node name="Room1LeftVisual" type="Polygon2D" parent="Walls" unique_id=535987826]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-556, -240, -524, -240, -524, 0, -556, 0)
+
+[node name="Room1Right" type="CollisionShape2D" parent="Walls" unique_id=1942844417]
+position = Vector2(-240, -120)
+shape = SubResource("Room1RightShape")
+
+[node name="Room1RightVisual" type="Polygon2D" parent="Walls" unique_id=1407574777]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-256, -240, -224, -240, -224, 0, -256, 0)
+
+[node name="Room1BottomL" type="CollisionShape2D" parent="Walls" unique_id=554658040]
+position = Vector2(-480, 0)
+shape = SubResource("Room1BottomLShape")
+
+[node name="Room1BottomLVisual" type="Polygon2D" parent="Walls" unique_id=1471985230]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-540, -16, -420, -16, -420, 16, -540, 16)
+
+[node name="Room1BottomR" type="CollisionShape2D" parent="Walls" unique_id=1803048203]
+position = Vector2(-300, 0)
+shape = SubResource("Room1BottomRShape")
+
+[node name="Room1BottomRVisual" type="Polygon2D" parent="Walls" unique_id=1380980410]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-360, -16, -240, -16, -240, 16, -360, 16)
+
+[node name="CenterBlock" type="CollisionShape2D" parent="Walls" unique_id=217999996]
+position = Vector2(30, -40)
+shape = SubResource("CenterBlockShape")
+
+[node name="CenterBlockVisual" type="Polygon2D" parent="Walls" unique_id=1239237311]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-95, -56, 155, -56, 155, -24, -95, -24)
+
+[node name="CenterBlock2" type="CollisionShape2D" parent="Walls" unique_id=805055361]
+position = Vector2(30, 120)
+shape = SubResource("CenterBlock2Shape")
+
+[node name="CenterBlock2Visual" type="Polygon2D" parent="Walls" unique_id=1453175819]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-95, 104, 155, 104, 155, 136, -95, 136)
+
+[node name="CenterLeft" type="CollisionShape2D" parent="Walls" unique_id=1746284630]
+position = Vector2(-95, 40)
+shape = SubResource("CenterLeftShape")
+
+[node name="CenterLeftVisual" type="Polygon2D" parent="Walls" unique_id=768413477]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-111, -40, -79, -40, -79, 120, -111, 120)
+
+[node name="CenterRight" type="CollisionShape2D" parent="Walls" unique_id=1799129825]
+position = Vector2(155, 40)
+shape = SubResource("CenterRightShape")
+
+[node name="CenterRightVisual" type="Polygon2D" parent="Walls" unique_id=1423131856]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(139, -40, 171, -40, 171, 120, 139, 120)
+
+[node name="RightRoomTop" type="CollisionShape2D" parent="Walls" unique_id=1082125496]
+position = Vector2(410, -210)
+shape = SubResource("RightRoomTopShape")
+
+[node name="RightRoomTopVisual" type="Polygon2D" parent="Walls" unique_id=655827171]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(280, -226, 540, -226, 540, -194, 280, -194)
+
+[node name="RightRoomLeft" type="CollisionShape2D" parent="Walls" unique_id=149443243]
+position = Vector2(280, -80)
+shape = SubResource("RightRoomLeftShape")
+
+[node name="RightRoomLeftVisual" type="Polygon2D" parent="Walls" unique_id=1636529099]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(264, -210, 296, -210, 296, 50, 264, 50)
+
+[node name="RightRoomBottom" type="CollisionShape2D" parent="Walls" unique_id=463089518]
+position = Vector2(410, 50)
+shape = SubResource("RightRoomBottomShape")
+
+[node name="RightRoomBottomVisual" type="Polygon2D" parent="Walls" unique_id=1049741223]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(280, 34, 540, 34, 540, 66, 280, 66)
+
+[node name="BottomRoomTop" type="CollisionShape2D" parent="Walls" unique_id=573129460]
+position = Vector2(380, 230)
+shape = SubResource("BottomRoomTopShape")
+
+[node name="BottomRoomTopVisual" type="Polygon2D" parent="Walls" unique_id=1496586160]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(250, 214, 510, 214, 510, 246, 250, 246)
+
+[node name="BottomRoomLeft" type="CollisionShape2D" parent="Walls" unique_id=419434634]
+position = Vector2(250, 320)
+shape = SubResource("BottomRoomLeftShape")
+
+[node name="BottomRoomLeftVisual" type="Polygon2D" parent="Walls" unique_id=1626226834]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(234, 230, 266, 230, 266, 410, 234, 410)
+
+[node name="BottomRoomRight" type="CollisionShape2D" parent="Walls" unique_id=796091619]
+position = Vector2(510, 320)
+shape = SubResource("BottomRoomRightShape")
+
+[node name="BottomRoomRightVisual" type="Polygon2D" parent="Walls" unique_id=1728918683]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(494, 230, 526, 230, 526, 410, 494, 410)
+
+[node name="SmallCover" type="CollisionShape2D" parent="Walls" unique_id=350551037]
+position = Vector2(-360, 240)
+shape = SubResource("SmallCoverShape")
+
+[node name="SmallCoverVisual" type="Polygon2D" parent="Walls" unique_id=1485548713]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-445, 224, -275, 224, -275, 256, -445, 256)
+
+[node name="SmallCover2" type="CollisionShape2D" parent="Walls" unique_id=181264473]
+position = Vector2(-450, 330)
+shape = SubResource("SmallCover2Shape")
+
+[node name="SmallCover2Visual" type="Polygon2D" parent="Walls" unique_id=519050596]
+color = Color(0.32, 0.32, 0.32, 1)
+polygon = PackedVector2Array(-466, 255, -434, 255, -434, 405, -466, 405)
+
+[node name="ExitZone" type="Area2D" parent="." unique_id=1199178693]
+position = Vector2(-610, 360)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitZone" unique_id=231426127]
+shape = SubResource("ExitShape")
+
+[node name="ExitVisual" type="Polygon2D" parent="ExitZone" unique_id=182058432]
+color = Color(0.1, 1, 0.25, 0.35)
+polygon = PackedVector2Array(-48, -48, 48, -48, 48, 48, -48, 48)
+
+[node name="Player" parent="." unique_id=876944355 instance=ExtResource("1")]
+position = Vector2(-610, 360)
+
+[node name="Enemies" type="Node2D" parent="." unique_id=1529619125]
+
+[node name="Enemy1" parent="Enemies" unique_id=789587860 instance=ExtResource("2")]
+position = Vector2(-431, -87)
+field_of_view_degrees = 360.0
+
+[node name="Enemy2" parent="Enemies" unique_id=1371957146 instance=ExtResource("2")]
+position = Vector2(53, 176)
+field_of_view_degrees = 360.0
+
+[node name="Enemy3" parent="Enemies" unique_id=126131475 instance=ExtResource("2")]
+position = Vector2(-354, 140)
+rotation = 0.00876042
+field_of_view_degrees = 360.0
+
+[node name="Enemy4" parent="Enemies" unique_id=1420806485 instance=ExtResource("2")]
+position = Vector2(202, 88)
+field_of_view_degrees = 360.0
+
+[node name="Enemy5" parent="Enemies" unique_id=294766652 instance=ExtResource("2")]
+position = Vector2(-300, 280)
+
+[node name="Enemy" parent="Enemies" unique_id=363325152 instance=ExtResource("4_oc4kc")]
+position = Vector2(214, -167)
+rotation = 1.5785195
+field_of_view_degrees = 360.0
+
+[node name="Enemy6" parent="Enemies" unique_id=2065185213 instance=ExtResource("4_oc4kc")]
+position = Vector2(-378, -192)
+field_of_view_degrees = 360.0
+
+[node name="Enemy7" parent="Enemies" unique_id=1570232815 instance=ExtResource("4_oc4kc")]
+position = Vector2(-401, 286)
+
+[node name="HUD" parent="." unique_id=1044065643 instance=ExtResource("3")]
+
+[node name="PauseMenu" parent="." unique_id=1411970051 instance=ExtResource("4")]
+
+[node name="LevelController" type="Node" parent="." unique_id=1394509073]
+script = ExtResource("5")

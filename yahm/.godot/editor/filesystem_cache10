@@ -1,0 +1,279 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1782017681
+README_INSTALL.md::TextFile::-1::1782014463::0::1::::<><><>0<>0<><>::
+::res://assets/::1782017654
+::res://assets/audio/::1782017654
+::res://assets/audio/sfx/::1782017654
+enemy_attack.mp3::AudioStreamMP3::5602805969097979251::1782009799::1782014561::1::::<><><>0<>0<>431a365f3a258834df02a37949d94e95<>res://.godot/imported/enemy_attack.mp3-daf800ac68fccf217f013545961c107e.mp3str::
+gun.mp3::AudioStreamMP3::2054415390179606456::1782009749::1782014561::1::::<><><>0<>0<>2c3e27580327be80a8447f01530fb9cb<>res://.godot/imported/gun.mp3-a48ffd6fe29213d101707f4b415e11ae.mp3str::
+parry.mp3::AudioStreamMP3::4697540795678055126::1782011327::1782014561::1::::<><><>0<>0<>e010cc1d6b9c1418a559ef3e5134506c<>res://.godot/imported/parry.mp3-73cab9338df14e4304746e26415ccef5.mp3str::
+sword.mp3::AudioStreamMP3::8395646093950357704::1782009780::1782014561::1::::<><><>0<>0<>f682dd0e7ea4cb4e850beb8392b6f0cc<>res://.godot/imported/sword.mp3-084fc92e4ada2afea47a4bd8a8848f6b.mp3str::
+::res://assets/sprites/::1782017654
+::res://assets/sprites/entities/::1782017654
+enemy.png::CompressedTexture2D::7174155396318887174::1685727744::1782014642::1::::<><><>0<>0<>5a9f3740abf8103de1590142a3de78c7<>res://.godot/imported/enemy.png-5ae8a46c8af4abf364bc691574432267.ctex::
+player.png::CompressedTexture2D::5040978734702662::1754276812::1782014642::1::::<><><>0<>0<>78be3aabd7b45d45297ff28b8c66cddb<>res://.godot/imported/player.png-afcf50e40d8f77afb11ad53686456873.ctex::
+rat.png::CompressedTexture2D::5271387151549922434::1714564401::1782014642::1::::<><><>0<>0<>a0b2ba91b1b2eb61238902e3a31c4ea3<>res://.godot/imported/rat.png-7a2547cd32b694b1ecd26d81cfebd51b.ctex::
+::res://assets/sprites/env/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/::1782017655
+Dungeon_Character_at.png::CompressedTexture2D::7363408129714822965::1544159086::1782014642::1::::<><><>0<>0<>36242d871bde963cb6358b19bf7605fc<>res://.godot/imported/Dungeon_Character_at.png-9d2f247d2f9941f037b05b3f1f9e01c6.ctex::
+Dungeon_Tileset_at.png::CompressedTexture2D::3807234896126158765::1544159178::1782014642::1::::<><><>0<>0<>a7e4e95ac385e7f0ca6ed25bdd02d676<>res://.godot/imported/Dungeon_Tileset_at.png-6a9bb77eb93a21656b91a0b4584e79ed.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/character and tileset/::1782017654
+demonstration.png::CompressedTexture2D::6553881791099446391::1544490628::1782014642::1::::<><><>0<>0<>f2cb15c81fcc9597aa5ce84a376440a5<>res://.godot/imported/demonstration.png-bb98d9976e8be36d086e0da97f1e7be6.ctex::
+Dungeon_Character.png::CompressedTexture2D::263359702359028219::1544147504::1782014642::1::::<><><>0<>0<>234e52069b85e6a85f8010c79ee710e1<>res://.godot/imported/Dungeon_Character.png-d6828a9df20d525079f230a43f65004a.ctex::
+Dungeon_Character_2.png::CompressedTexture2D::1691368138054816120::1544158960::1782014642::1::::<><><>0<>0<>a6f6ab6ac896d98bba3f8e24672491a8<>res://.godot/imported/Dungeon_Character_2.png-3bb18722f12cd7d0f009124c981bce6c.ctex::
+Dungeon_Tileset.png::CompressedTexture2D::1999963800622741690::1544179664::1782014642::1::::<><><>0<>0<>30e0b0c9e65f8080c883664459bad217<>res://.godot/imported/Dungeon_Tileset.png-674fc08bac558f241569ef94a41d0d06.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skeleton1/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skeleton1/v1/::1782017654
+skeleton_v1_1.png::CompressedTexture2D::8080213381231706783::1544157956::1782014642::1::::<><><>0<>0<>df389db0151f146150e0e797ddc95ea1<>res://.godot/imported/skeleton_v1_1.png-32ec2102953d8af5a93088f4d98b8bbd.ctex::
+skeleton_v1_2.png::CompressedTexture2D::538132299378356739::1544157956::1782014642::1::::<><><>0<>0<>bd872ab2df965b6689ba576cd7bc55c7<>res://.godot/imported/skeleton_v1_2.png-88e1ac364c40f320783ea2b203e700ab.ctex::
+skeleton_v1_3.png::CompressedTexture2D::3156037851902804271::1544157956::1782014642::1::::<><><>0<>0<>8c479fa374e4e5ead7fdf9fd8af8ef55<>res://.godot/imported/skeleton_v1_3.png-8a31759d93d5198f7a7f1182bc1fe43c.ctex::
+skeleton_v1_4.png::CompressedTexture2D::7037520330449557015::1544157956::1782014642::1::::<><><>0<>0<>f6820d386bd4e6bfc823f9097f5f8627<>res://.godot/imported/skeleton_v1_4.png-06cbb06b7a384f7b350f5a5bf5ca9790.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skeleton1/v2/::1782017654
+skeleton_v2_1.png::CompressedTexture2D::4113310128615180629::1544157916::1782014642::1::::<><><>0<>0<>bb7803b190620aba937ae335f67cb2ee<>res://.godot/imported/skeleton_v2_1.png-9fafac4811b66b04ed9859e212eb0ad4.ctex::
+skeleton_v2_2.png::CompressedTexture2D::1196475409018188057::1544157916::1782014642::1::::<><><>0<>0<>164f548aeebfa81394f594f550b913e8<>res://.godot/imported/skeleton_v2_2.png-5e99e06786ac7093c26bfe6b0f7fe383.ctex::
+skeleton_v2_3.png::CompressedTexture2D::1306841861376577043::1544157916::1782014642::1::::<><><>0<>0<>dad60f9cfcd8300b41824c01418849e4<>res://.godot/imported/skeleton_v2_3.png-1ed584408de5f6bed66cafe6f1c7810f.ctex::
+skeleton_v2_4.png::CompressedTexture2D::5386846437810439125::1544157916::1782014642::1::::<><><>0<>0<>cf3dd839cd03b514ad473ff6ae637c47<>res://.godot/imported/skeleton_v2_4.png-e410214254e520f0f6ff79a57cfa6716.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skeleton2/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skeleton2/v1/::1782017654
+skeleton2_v1_1.png::CompressedTexture2D::3238376503336703789::1544158102::1782014642::1::::<><><>0<>0<>1da8ab6d0bba421fdc20ecd090b540b2<>res://.godot/imported/skeleton2_v1_1.png-b742a70e1bf4c4ce5ddd5110386e97ac.ctex::
+skeleton2_v1_2.png::CompressedTexture2D::39274350904884821::1544158102::1782014642::1::::<><><>0<>0<>d3d640e09027e3dcded97f60b4af519f<>res://.godot/imported/skeleton2_v1_2.png-70b73e9f150597f5ddd8fe210eda516c.ctex::
+skeleton2_v1_3.png::CompressedTexture2D::3561712354487261030::1544158102::1782014642::1::::<><><>0<>0<>02574e419df592e33872359e2009fc11<>res://.godot/imported/skeleton2_v1_3.png-f527d93b4866aff9621dc53bb5d7d0d9.ctex::
+skeleton2_v1_4.png::CompressedTexture2D::4962408575979701344::1544158102::1782014642::1::::<><><>0<>0<>e9864f78c1513f7be34953d837de9cac<>res://.godot/imported/skeleton2_v1_4.png-1acfafb2a9ccb9965a22d0baf55badf6.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skeleton2/v2/::1782017654
+skeleton2_v2_1.png::CompressedTexture2D::245849157931146318::1544158142::1782014642::1::::<><><>0<>0<>14e255103f8a2ca2264965ff48cc87f1<>res://.godot/imported/skeleton2_v2_1.png-8d6a0d38e5e1139fa0d085553a6293dd.ctex::
+skeleton2_v2_2.png::CompressedTexture2D::4700618603834401300::1544158142::1782014642::1::::<><><>0<>0<>5e2e4e4e655310ab864af79fa0b731e7<>res://.godot/imported/skeleton2_v2_2.png-e04eb7e6ba37591bdc42ca9b6992b362.ctex::
+skeleton2_v2_3.png::CompressedTexture2D::8200062278605561546::1544158142::1782014642::1::::<><><>0<>0<>96b588c1bb05b637b135f8e1236c5fb0<>res://.godot/imported/skeleton2_v2_3.png-ffaa743da24b91c2122023d9a4565659.ctex::
+skeleton2_v2_4.png::CompressedTexture2D::4263544917411961372::1544158142::1782014642::1::::<><><>0<>0<>6c080dddaa6a2ab1a318163d7b540592<>res://.godot/imported/skeleton2_v2_4.png-28bfa785ee8e220b5adf125bc4e22950.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skull/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skull/v1/::1782017654
+skull_v1_1.png::CompressedTexture2D::8646877266189552339::1544157472::1782014642::1::::<><><>0<>0<>045eff4eec1af7f0929688a6d3212c47<>res://.godot/imported/skull_v1_1.png-f43be367641ce8f5d9cfe28c42f6b298.ctex::
+skull_v1_2.png::CompressedTexture2D::6244658907661550418::1544157472::1782014642::1::::<><><>0<>0<>90cc597bbc1594e8f6e73b5189baa7d3<>res://.godot/imported/skull_v1_2.png-6384d5d1df13c5ff6c72032d1d21c9da.ctex::
+skull_v1_3.png::CompressedTexture2D::4931332174564916524::1544157472::1782014642::1::::<><><>0<>0<>19dd6973f7d21b52bb0639e63be927a8<>res://.godot/imported/skull_v1_3.png-05f2a439212b94d2bacb09580870babd.ctex::
+skull_v1_4.png::CompressedTexture2D::3197009397302020611::1544157472::1782014642::1::::<><><>0<>0<>d9513f97ef8924d0007ebfbb07a7813a<>res://.godot/imported/skull_v1_4.png-e6f6fbf3c186d64f49e533c0c76eb987.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/skull/v2/::1782017654
+skull_v2_1.png::CompressedTexture2D::4080060134220612310::1544157506::1782014642::1::::<><><>0<>0<>01736e590714e67a48933e32b1192433<>res://.godot/imported/skull_v2_1.png-fb5ca1a057c0cf98c29be0206e619858.ctex::
+skull_v2_2.png::CompressedTexture2D::2499724865299731834::1544157506::1782014642::1::::<><><>0<>0<>14b258b602d31c9f216ec7fc8d79f84b<>res://.godot/imported/skull_v2_2.png-2dbab9aa3d699ec216a0c0c63cffb70d.ctex::
+skull_v2_3.png::CompressedTexture2D::5751448694608132599::1544157506::1782014642::1::::<><><>0<>0<>d91b0b7e0527006a15a9127c9bcb3d8d<>res://.godot/imported/skull_v2_3.png-77d12e072c594eefeca4d4de2fa3c81c.ctex::
+skull_v2_4.png::CompressedTexture2D::7236686212975796930::1544157506::1782014642::1::::<><><>0<>0<>6fb1e8e69625278719625871239a82c2<>res://.godot/imported/skull_v2_4.png-54bf5b03b6954e6331d3cccc4a368836.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/vampire/::1782017654
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/vampire/v1/::1782017654
+vampire_v1_1.png::CompressedTexture2D::4362370528663218145::1544157192::1782014642::1::::<><><>0<>0<>d910a73f7d4201fdce9b3b5d054e0fad<>res://.godot/imported/vampire_v1_1.png-aeea80bbbc19fdf5a6ab8473e03fbf2b.ctex::
+vampire_v1_2.png::CompressedTexture2D::8126191815436533050::1544157192::1782014642::1::::<><><>0<>0<>d44e2604dacb7afaa135539f88a51aff<>res://.godot/imported/vampire_v1_2.png-deaa0234169f3ba7c9620ef7b0d7b91b.ctex::
+vampire_v1_3.png::CompressedTexture2D::3756136398321999681::1544157192::1782014642::1::::<><><>0<>0<>9bdb56a9557ebcdbf7c454c0c0a903c7<>res://.godot/imported/vampire_v1_3.png-a3cc2571b2b42ae74fe0849ad1345f79.ctex::
+vampire_v1_4.png::CompressedTexture2D::7510471613548405298::1544157192::1782014642::1::::<><><>0<>0<>71965521f577a7ecff2f4652e4a1dd53<>res://.godot/imported/vampire_v1_4.png-9f99cf311a3e801e86c7e63e207957df.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/monsters_idle/vampire/v2/::1782017654
+vampire_v2_1.png::CompressedTexture2D::6951599778178857748::1544157220::1782014642::1::::<><><>0<>0<>cf5d027df36301184fc18363acc5ffeb<>res://.godot/imported/vampire_v2_1.png-3b8240077e0f118bd7ff47b92b1d37ab.ctex::
+vampire_v2_2.png::CompressedTexture2D::397645931928208726::1544157220::1782014642::1::::<><><>0<>0<>40a7b7a8692bc7ecef900aeebd36f7e3<>res://.godot/imported/vampire_v2_2.png-44e2209490adb7b63fb3c14429b1ec36.ctex::
+vampire_v2_3.png::CompressedTexture2D::2397877806660517452::1544157220::1782014642::1::::<><><>0<>0<>3bd9523c37ee7c2881d30460da736ec7<>res://.godot/imported/vampire_v2_3.png-1ab24374710939bbe47a4578bd88acc7.ctex::
+vampire_v2_4.png::CompressedTexture2D::7018432170079924349::1544157220::1782014642::1::::<><><>0<>0<>522fb0abee9f24df09a65cdcf869376b<>res://.godot/imported/vampire_v2_4.png-ffcb08db972706fbcaab154095f75f34.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/::1782017655
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest1/::1782017655
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest1/v1/::1782017655
+priest1_v1_1.png::CompressedTexture2D::5883692043870638617::1544149238::1782014642::1::::<><><>0<>0<>2802c5662802e5c1398c4fff80649e2d<>res://.godot/imported/priest1_v1_1.png-750a1057a1cacf954b3847fb25a982cd.ctex::
+priest1_v1_2.png::CompressedTexture2D::4826596600700908003::1544149238::1782014642::1::::<><><>0<>0<>7fdd29e59c6720522365459cfc0c87a5<>res://.godot/imported/priest1_v1_2.png-21bff462ba978f186bc18eabbd170269.ctex::
+priest1_v1_3.png::CompressedTexture2D::5531266682748475228::1544149238::1782014642::1::::<><><>0<>0<>9f3b8efd85fb0b63016eacfbe2067727<>res://.godot/imported/priest1_v1_3.png-5952546f0c37527018e814838d8b7409.ctex::
+priest1_v1_4.png::CompressedTexture2D::2012170040141647709::1544149238::1782014642::1::::<><><>0<>0<>345883f2e423f59c2ce3ea45f5ac2fc0<>res://.godot/imported/priest1_v1_4.png-9b6659327d5c5a3c52dee171634ebac2.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest1/v2/::1782017655
+priest1_v2_1.png::CompressedTexture2D::860978360787212359::1544149322::1782014642::1::::<><><>0<>0<>e0f89b2ab6de851185c44f58299d05bb<>res://.godot/imported/priest1_v2_1.png-dfbb74caf7a4f003e66dad1b73722bfe.ctex::
+priest1_v2_2.png::CompressedTexture2D::2790624532743699158::1544149322::1782014642::1::::<><><>0<>0<>6d5a52d36eeeebd99aa67fb0409856fb<>res://.godot/imported/priest1_v2_2.png-3873a920782db69882938e4aa244c1a8.ctex::
+priest1_v2_3.png::CompressedTexture2D::8792958000815833449::1544149322::1782014642::1::::<><><>0<>0<>5ff063e4205feffcbb86e6dad2ea2bff<>res://.godot/imported/priest1_v2_3.png-5670a35b290b7a7641d2a4c6781464e0.ctex::
+priest1_v2_4.png::CompressedTexture2D::4681571176398064969::1544149322::1782014642::1::::<><><>0<>0<>2a545655022624fdd7b4962048b848dd<>res://.godot/imported/priest1_v2_4.png-7feaf4847ff6cd7ae3abe0752bcc26e8.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest2/::1782017655
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest2/v1/::1782017655
+priest2_v1_1.png::CompressedTexture2D::8834042783067943414::1544149406::1782014642::1::::<><><>0<>0<>d57d8d57212fc24bafc3d19d175ad82f<>res://.godot/imported/priest2_v1_1.png-d1a4da4ff6cdbd4380073dc9db1bda21.ctex::
+priest2_v1_2.png::CompressedTexture2D::1493334792669125684::1544149406::1782014642::1::::<><><>0<>0<>bf0a80d8b1d57e80a53c6d3e21a952c2<>res://.godot/imported/priest2_v1_2.png-ddc1efdf8ec20db2f82fd93e3d8fe8a9.ctex::
+priest2_v1_3.png::CompressedTexture2D::3447901816726322358::1544149406::1782014642::1::::<><><>0<>0<>dbefff3bbc2606aeaa053784c575ae08<>res://.godot/imported/priest2_v1_3.png-fc2665de5e3860e575bda33947043b2d.ctex::
+priest2_v1_4.png::CompressedTexture2D::4699323264286144997::1544149406::1782014642::1::::<><><>0<>0<>bb72992fbe74ab2175b18bee30cf40f7<>res://.godot/imported/priest2_v1_4.png-4f853efbca40e89238dd59bd55a000d5.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest2/v2/::1782017655
+priest2_v2_1.png::CompressedTexture2D::3144374950726187220::1544149420::1782014642::1::::<><><>0<>0<>c0e8f6bbf70e8b2f0237bc7de3b9b2b6<>res://.godot/imported/priest2_v2_1.png-771971acbe4a25a789703ba7297d7c1a.ctex::
+priest2_v2_2.png::CompressedTexture2D::211643111345986306::1544149420::1782014642::1::::<><><>0<>0<>c4c4753fc46171f831623f68856d73aa<>res://.godot/imported/priest2_v2_2.png-194d1d718608c37a18155503ceeae18a.ctex::
+priest2_v2_3.png::CompressedTexture2D::76672000085375627::1544149420::1782014642::1::::<><><>0<>0<>ff199c69832e1193dc60c55cb5d0e202<>res://.godot/imported/priest2_v2_3.png-7121054427c29c4099722628709949c5.ctex::
+priest2_v2_4.png::CompressedTexture2D::1233698177507960097::1544149420::1782014642::1::::<><><>0<>0<>be59e8a5ab6148341cb9d588222487f8<>res://.godot/imported/priest2_v2_4.png-e67ab88b1defbcd473ebd7e98b66348e.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest3/::1782017655
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest3/v1/::1782017655
+priest3_v1_1.png::CompressedTexture2D::5084049468480283157::1544149492::1782014642::1::::<><><>0<>0<>da24fdeef0b885d5e3c824334b8331e1<>res://.godot/imported/priest3_v1_1.png-3e234909abb2113b1787d58ab2654710.ctex::
+priest3_v1_2.png::CompressedTexture2D::4603052379487773155::1544149492::1782014642::1::::<><><>0<>0<>dabe6a76722b53d60cdc3c1a55183cc3<>res://.godot/imported/priest3_v1_2.png-bdf08ba5650edc9d6a728d5bf926c30e.ctex::
+priest3_v1_3.png::CompressedTexture2D::2881077396433736591::1544149492::1782014642::1::::<><><>0<>0<>151c9586dceea1c79f4ee7c981b0e8c2<>res://.godot/imported/priest3_v1_3.png-8abc18f0849baab7d12b5ba6d7bf22c2.ctex::
+priest3_v1_4.png::CompressedTexture2D::3517019152269243814::1544149492::1782014642::1::::<><><>0<>0<>7e2cb6bd953d10230777064b212c2997<>res://.godot/imported/priest3_v1_4.png-ecc3e1ddb76202480fc600512200b66e.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/Character_animation/priests_idle/priest3/v2/::1782017655
+priest3_v2_1.png::CompressedTexture2D::4222298035848919606::1544149508::1782014642::1::::<><><>0<>0<>618ed84baf7eeacee682c6cd146c423a<>res://.godot/imported/priest3_v2_1.png-90cf92d08e63002fdd5bbd2d8d19818d.ctex::
+priest3_v2_2.png::CompressedTexture2D::8825838573672201748::1544149508::1782014642::1::::<><><>0<>0<>c89de6e1b0c75197710a7c00c1ef04be<>res://.godot/imported/priest3_v2_2.png-00ecff23e3c730d5d9cd973a3675ab8b.ctex::
+priest3_v2_3.png::CompressedTexture2D::4131413082801426942::1544149508::1782014642::1::::<><><>0<>0<>6857ca4154c15baec5916b31f8e07c24<>res://.godot/imported/priest3_v2_3.png-0287b233ac4c9fd3fec4c40887ec4769.ctex::
+priest3_v2_4.png::CompressedTexture2D::6489019187712929564::1544149508::1782014642::1::::<><><>0<>0<>2b2f5e6e4e74da6fcfb7c57496ecb059<>res://.godot/imported/priest3_v2_4.png-44a9d702eb7d21fe25ac558a21c000f5.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/interface/::1782017655
+arrow_1.png::CompressedTexture2D::1945254080333653986::1544158772::1782014642::1::::<><><>0<>0<>faeac5791824653ebf4d847a142c9f9a<>res://.godot/imported/arrow_1.png-3b0ece87c450669846310a2295e67261.ctex::
+arrow_2.png::CompressedTexture2D::6989104281544018208::1544158772::1782014642::1::::<><><>0<>0<>c60984fa0968cbf5d5179c336aa1f283<>res://.godot/imported/arrow_2.png-04e1e58cb48873a06ed5c3a824872d2b.ctex::
+arrow_3.png::CompressedTexture2D::5064535739521285758::1544158772::1782014642::1::::<><><>0<>0<>7d14eb8c4e349a28cfdadda367d17a77<>res://.godot/imported/arrow_3.png-763f44adc7ed92a109fc1f641f7bdc80.ctex::
+arrow_4.png::CompressedTexture2D::1938955055273749508::1544158772::1782014642::1::::<><><>0<>0<>9605e7fe60313cbd2c58600ac4d063bc<>res://.godot/imported/arrow_4.png-e1f8d096662d48dd28466ea6c9c066c8.ctex::
+square_left_1.png::CompressedTexture2D::5736091825554008725::1544158540::1782014642::1::::<><><>0<>0<>c3cf8b58e002a1172eb9c182fd60661a<>res://.godot/imported/square_left_1.png-81677b468c50a200ff06db8f1a8b6a43.ctex::
+square_left_2.png::CompressedTexture2D::3305744047463576026::1544158540::1782014642::1::::<><><>0<>0<>607d6138fa031bef256d185a35744c72<>res://.godot/imported/square_left_2.png-3beedb9b2d610c2549914684c0e9818d.ctex::
+square_left_2_1.png::CompressedTexture2D::4299545920798417790::1544158610::1782014642::1::::<><><>0<>0<>9f82d0218ff1e077260a8764f814ef53<>res://.godot/imported/square_left_2_1.png-3f3316e00d0d256dded49deb7888f2b6.ctex::
+square_left_2_2.png::CompressedTexture2D::5517329962327625284::1544158610::1782014642::1::::<><><>0<>0<>bf040dbdc0ea2fc7c281099c3d2a2178<>res://.godot/imported/square_left_2_2.png-4001e089f0969bfd6ab9b4ddda1ee7ba.ctex::
+square_left_2_3.png::CompressedTexture2D::6981250918741984604::1544158610::1782014642::1::::<><><>0<>0<>bc2954758f72d9db05d337de8bb2f6df<>res://.godot/imported/square_left_2_3.png-dc5253a09a3cca0dd2e60f461ecd2529.ctex::
+square_left_2_4.png::CompressedTexture2D::7645205766661605857::1544158610::1782014642::1::::<><><>0<>0<>c05cc29c72ac6f3c9a90470316897666<>res://.godot/imported/square_left_2_4.png-d899bf274188f5ceaf1d18ffab124ac3.ctex::
+square_left_3.png::CompressedTexture2D::7937309771374856511::1544158540::1782014642::1::::<><><>0<>0<>7c51f500e3c2d65b3fac97e9650ae055<>res://.godot/imported/square_left_3.png-5ade3b44ee29da26b6eacce54d479a9e.ctex::
+square_left_4.png::CompressedTexture2D::765145614007631563::1544158540::1782014642::1::::<><><>0<>0<>95e5fe23485e5e51bf57330d8c8b8ffd<>res://.godot/imported/square_left_4.png-7d93e83856f194c2e3b0e158861bafd0.ctex::
+square_right_1.png::CompressedTexture2D::1565267468456201978::1544158516::1782014642::1::::<><><>0<>0<>bf8989d95e1f2e0e2c15c53a0e5a480b<>res://.godot/imported/square_right_1.png-b2d41db6e97724fe854bdc6af54d260a.ctex::
+square_right_2.png::CompressedTexture2D::687358128402227465::1544158516::1782014642::1::::<><><>0<>0<>5765fdceaf02ff3f757f40b7d7559f87<>res://.godot/imported/square_right_2.png-5f1258a03d8a4599b65ccdd8211e48dc.ctex::
+square_right_2_1.png::CompressedTexture2D::2885483529608337887::1544158578::1782014642::1::::<><><>0<>0<>23dd76c2ac47c9887c63f9bae5446864<>res://.godot/imported/square_right_2_1.png-a1007e86fc1942cf7cf345677cef6462.ctex::
+square_right_2_2.png::CompressedTexture2D::3519475965280289428::1544158578::1782014642::1::::<><><>0<>0<>cbac41aae20100d2fe4b8338dd6bac16<>res://.godot/imported/square_right_2_2.png-a1c61af52e8d455452f2570b815ad456.ctex::
+square_right_2_3.png::CompressedTexture2D::3173403230588932704::1544158578::1782014642::1::::<><><>0<>0<>e5d97ce3c4bea82675b3d3641a306995<>res://.godot/imported/square_right_2_3.png-838d93f8c6c27103004992d867332900.ctex::
+square_right_2_4.png::CompressedTexture2D::6697514217056584223::1544158578::1782014642::1::::<><><>0<>0<>d6c30c2f822838bc3e5963f8ce000bad<>res://.godot/imported/square_right_2_4.png-1241950fc839f02c86701630c103c19d.ctex::
+square_right_3.png::CompressedTexture2D::2774835053728127723::1544158516::1782014642::1::::<><><>0<>0<>346bb593727e3d83a90fd5c53ce9d655<>res://.godot/imported/square_right_3.png-238a9f8b24dce0b2bf51e338cd989863.ctex::
+square_right_4.png::CompressedTexture2D::8326558271761343154::1544158516::1782014642::1::::<><><>0<>0<>fdb9e591d41cbc3a68d97cb65973c039<>res://.godot/imported/square_right_4.png-00b593f29fb0a37e6984d448bdbe2c37.ctex::
+square_up_down_1.png::CompressedTexture2D::7159548242115463927::1544158440::1782014642::1::::<><><>0<>0<>44b2e027394408dc3784c1514ef10576<>res://.godot/imported/square_up_down_1.png-fc53e2260a3b3af6feef34da75461b7b.ctex::
+square_up_down_2.png::CompressedTexture2D::8371042005671180341::1544158440::1782014642::1::::<><><>0<>0<>3fac769260ed38cf2134d6e49d5aef9f<>res://.godot/imported/square_up_down_2.png-9a81f5dc641b08bfdad3171fd505ff63.ctex::
+square_up_down_3.png::CompressedTexture2D::7500557623413149566::1544158440::1782014642::1::::<><><>0<>0<>024fc500c94b9f13c3bf4c9fa2d0f21e<>res://.godot/imported/square_up_down_3.png-791622eebce14b4405b85037f861b8d3.ctex::
+square_up_down_4.png::CompressedTexture2D::6588608498449243339::1544158440::1782014642::1::::<><><>0<>0<>ed15fce3d2ebc2c337d91f48e8efadcb<>res://.godot/imported/square_up_down_4.png-528cdabe4b16196feb663cdfefbbc7dd.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/::1782017655
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/arrow/::1782017655
+arrow_1.png::CompressedTexture2D::2758956159626886971::1544489186::1782014642::1::::<><><>0<>0<>860a9ea89b273f615df1abf2b800c3f4<>res://.godot/imported/arrow_1.png-2175e278a6c194b437fe68680f1c0e14.ctex::
+arrow_2.png::CompressedTexture2D::3716603916490126528::1544489186::1782014642::1::::<><><>0<>0<>2569bc25fa9501eec6ad225b5609f4c1<>res://.godot/imported/arrow_2.png-3f9c2cc2a204c7efbe7a9839bc1619a3.ctex::
+arrow_3.png::CompressedTexture2D::1115452938280228645::1544489186::1782014642::1::::<><><>0<>0<>b8cc2a1d10e4a39b37b3333f5f4e901b<>res://.godot/imported/arrow_3.png-0b7a2236f53fb81d74dfbad33bb05898.ctex::
+arrow_4.png::CompressedTexture2D::8053708966324092997::1544489186::1782014642::1::::<><><>0<>0<>b2af47e5362f0ee0eb86906101565ac7<>res://.godot/imported/arrow_4.png-6db1203e964bbe8d869089e251328452.ctex::
+Just_arrow.png::CompressedTexture2D::131499297768750282::1544489236::1782014642::1::::<><><>0<>0<>3a8b713e4bc3df14ee4837c0fd8c5e40<>res://.godot/imported/Just_arrow.png-412379c5008b4c330d1260af10867641.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/box_1/::1782017655
+box_1_1.png::CompressedTexture2D::5101148252662793222::1544481566::1782014642::1::::<><><>0<>0<>f61de83afe6b01358377544f88adeb9f<>res://.godot/imported/box_1_1.png-19faa60f3df355f38721556a4496214c.ctex::
+box_1_2.png::CompressedTexture2D::6345382167902179796::1544481566::1782014642::1::::<><><>0<>0<>35b7276b1f4267befb2861be0d1015e2<>res://.godot/imported/box_1_2.png-e584149ec599490a1fe53a5280c077d5.ctex::
+box_1_3.png::CompressedTexture2D::3036398706476876571::1544481566::1782014642::1::::<><><>0<>0<>b8afc15f100504a92665adebe57941cb<>res://.godot/imported/box_1_3.png-02dc285861f0bc7cfdc7ca9a544cdaea.ctex::
+box_1_4.png::CompressedTexture2D::145880137603941274::1544481568::1782014642::1::::<><><>0<>0<>8a04ff793a494481af7c4f57894bde5c<>res://.godot/imported/box_1_4.png-e598a4c5996833aa0e68af9f1177b000.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/box_2/::1782017655
+box_2_1.png::CompressedTexture2D::2651462677214155919::1544481630::1782014642::1::::<><><>0<>0<>b1248e1accdaa9c44c854129badd0192<>res://.godot/imported/box_2_1.png-a71a437f0643fed658b785faf2e3e245.ctex::
+box_2_2.png::CompressedTexture2D::7752549333037778903::1544481630::1782014642::1::::<><><>0<>0<>8370abe69b74a386b8a978c02ebc2333<>res://.godot/imported/box_2_2.png-dcf628ed54d22212c620ea73bfc2442b.ctex::
+box_2_3.png::CompressedTexture2D::144607562098059566::1544481630::1782014642::1::::<><><>0<>0<>b7b3f65f875ae2de73780506dc4b3a2a<>res://.godot/imported/box_2_3.png-5ae52e49ac56c279c4dadb7fbccf33c5.ctex::
+box_2_4.png::CompressedTexture2D::4940415216249217870::1544481630::1782014642::1::::<><><>0<>0<>e0d54a6e13adbb415e8098e736716f26<>res://.godot/imported/box_2_4.png-248fa9048b4fbfdcac78be051965e451.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/chest/::1782017655
+chest_1.png::CompressedTexture2D::1085704029625307920::1544483402::1782014642::1::::<><><>0<>0<>8f7955ee1d26a46aed462ba39ac1d96d<>res://.godot/imported/chest_1.png-e68dbd5f20174b47fc013e4030605361.ctex::
+chest_2.png::CompressedTexture2D::5877391227956090829::1544483402::1782014642::1::::<><><>0<>0<>a6098c58670ac374b61c0662d5344beb<>res://.godot/imported/chest_2.png-068fee9df7d02ab7a0a0b2ed6d60a4dd.ctex::
+chest_3.png::CompressedTexture2D::8389227229432121914::1544483402::1782014642::1::::<><><>0<>0<>5118b91e85087ccc6e1ffcc77b949450<>res://.godot/imported/chest_3.png-2f11dd74a4dea5a42ba9e5e97efcb8de.ctex::
+chest_4.png::CompressedTexture2D::6761770870585982161::1544483402::1782014642::1::::<><><>0<>0<>3654c1cf406f5b243968aec9c853c253<>res://.godot/imported/chest_4.png-c607c3fd7e8f2a86d68cd5314db4e5ab.ctex::
+chest_open_1.png::CompressedTexture2D::1000496300266432096::1544483422::1782014642::1::::<><><>0<>0<>f19795cc9ecb76ce804c296fdde3416f<>res://.godot/imported/chest_open_1.png-68321e74cdba391dd55ea8bb5c161ef6.ctex::
+chest_open_2.png::CompressedTexture2D::8293277177868878926::1544483422::1782014642::1::::<><><>0<>0<>84301fdfaaeb016280661253d6ca6ff7<>res://.godot/imported/chest_open_2.png-e172f0eb9e033db7b76b4ed5cc7befdf.ctex::
+chest_open_3.png::CompressedTexture2D::3141630385555354106::1544483422::1782014642::1::::<><><>0<>0<>0ac07987a5f2f9f93da93f477b9b5194<>res://.godot/imported/chest_open_3.png-20f747b654d48c4ce084dfcf6e6913b8.ctex::
+chest_open_4.png::CompressedTexture2D::7831296518379901995::1544483422::1782014642::1::::<><><>0<>0<>b3934047070f9dbb3d411ad035a6370c<>res://.godot/imported/chest_open_4.png-17e99c80b7a6c9be0a73af4b1bd849e0.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/coin/::1782017655
+coin_1.png::CompressedTexture2D::1317794354490621400::1544156798::1782014642::1::::<><><>0<>0<>1b5fca46e96d2a704913fb7591ff4f78<>res://.godot/imported/coin_1.png-05fe391b9b31d2c81386e2ae5890003e.ctex::
+coin_2.png::CompressedTexture2D::5707971371953453057::1544156798::1782014642::1::::<><><>0<>0<>d6dfb0d60b8f53de0241056b4a1994e6<>res://.godot/imported/coin_2.png-f1a7bbf9a76d80451d0ac7c400ace59a.ctex::
+coin_3.png::CompressedTexture2D::4424639723038709445::1544156798::1782014642::1::::<><><>0<>0<>b9c227233691ec7eb3bf26ed70e2c307<>res://.godot/imported/coin_3.png-51f452c568011400269f9b32d14648a0.ctex::
+coin_4.png::CompressedTexture2D::5943533562821106389::1544156798::1782014642::1::::<><><>0<>0<>9a741fc14c9199eef8c3318d45fe37e5<>res://.godot/imported/coin_4.png-5999370e20163d486faeb627ba39db07.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/flag/::1782017655
+flag_1.png::CompressedTexture2D::2640013070696919191::1544156692::1782014642::1::::<><><>0<>0<>40d83ddc0bed6a484ee451b7bcc4b123<>res://.godot/imported/flag_1.png-4593805089ed2c96bff36c6f608f9cd1.ctex::
+flag_2.png::CompressedTexture2D::5006761875273229148::1544156692::1782014642::1::::<><><>0<>0<>ceee6af95ebc27f006adc36f65ab951b<>res://.godot/imported/flag_2.png-d66f98fb8af4493b2b54874aedc03c37.ctex::
+flag_3.png::CompressedTexture2D::5319886535309940190::1544156692::1782014642::1::::<><><>0<>0<>505c616b2f46a8bd027b4b61145b376f<>res://.godot/imported/flag_3.png-5f046e5209ba6d0a97a1f0c5e0300996.ctex::
+flag_4.png::CompressedTexture2D::8855646134551368754::1544156692::1782014642::1::::<><><>0<>0<>10e1e822e653fb015503a83c9d0006a8<>res://.godot/imported/flag_4.png-ccf65c9df34b8ace25b55552d10597bd.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/flamethrower/::1782017655
+flamethrower_1_1.png::CompressedTexture2D::1831232190303800519::1544488372::1782014642::1::::<><><>0<>0<>f950ed9878e6e9d2b8e1f811d9e5a69e<>res://.godot/imported/flamethrower_1_1.png-1a5ad7cb068b1c5ad6ebe3c5b24a2975.ctex::
+flamethrower_1_2.png::CompressedTexture2D::9215010257169598072::1544488372::1782014642::1::::<><><>0<>0<>f8f6cd3988751eaa89a3fff8f58b31dc<>res://.godot/imported/flamethrower_1_2.png-0e27adab347737bd2e6467731c5f1747.ctex::
+flamethrower_1_3.png::CompressedTexture2D::6341028956433924564::1544488372::1782014642::1::::<><><>0<>0<>fc808d9d81748b00bd1f1c22699d4442<>res://.godot/imported/flamethrower_1_3.png-1db1f443263d33d736d7605a5081412a.ctex::
+flamethrower_1_4.png::CompressedTexture2D::8409543687145212050::1544488372::1782014642::1::::<><><>0<>0<>9d43b4ab028e4a1cd472fd5b32c4c260<>res://.godot/imported/flamethrower_1_4.png-8e3a31004e13912522d7c44d8f5b53d3.ctex::
+flamethrower_2_1.png::CompressedTexture2D::6479644316952509037::1544488662::1782014642::1::::<><><>0<>0<>e5ef562ea51a62d9d5ef308bedd00388<>res://.godot/imported/flamethrower_2_1.png-c3017600ce3f0a57cd15afc11142466b.ctex::
+flamethrower_2_2.png::CompressedTexture2D::8514154818232136307::1544488662::1782014642::1::::<><><>0<>0<>f7ea17412fcec7424981127aa7872ae9<>res://.godot/imported/flamethrower_2_2.png-1f835ce01986472ca09229fe9d6f7b75.ctex::
+flamethrower_2_3.png::CompressedTexture2D::1454334789831636016::1544488662::1782014642::1::::<><><>0<>0<>a1532c6326588c75abf2124d196b2499<>res://.godot/imported/flamethrower_2_3.png-e80dbcddd4859651f20b1225178cd83d.ctex::
+flamethrower_2_4.png::CompressedTexture2D::6720823076448682758::1544488662::1782014642::1::::<><><>0<>0<>3f7e11f6b7bf73ac07db28e607fdaa9a<>res://.godot/imported/flamethrower_2_4.png-efe5ca0bfb67e5efd7c39e6b2cee80a6.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/flasks/::1782017655
+flasks_1_1.png::CompressedTexture2D::850153875163495532::1544155368::1782014642::1::::<><><>0<>0<>38e18e2386badf159673003ed3542735<>res://.godot/imported/flasks_1_1.png-3d3e57fe08b6be7dd6df9bcb66a1cbcc.ctex::
+flasks_1_2.png::CompressedTexture2D::2540644876587917077::1544155368::1782014642::1::::<><><>0<>0<>fff21cf03d83b7c0a287e840e1111296<>res://.godot/imported/flasks_1_2.png-6e7a0233cca9ca0c0b89ce338f35001f.ctex::
+flasks_1_3.png::CompressedTexture2D::3570729016706326147::1544155368::1782014642::1::::<><><>0<>0<>97ef4f017198c163623476eae0de8630<>res://.godot/imported/flasks_1_3.png-877b3e9f75544f687b5934400afa78be.ctex::
+flasks_1_4.png::CompressedTexture2D::2259721738085719119::1544155368::1782014642::1::::<><><>0<>0<>37e3275c6a17bf104759eb338b114ce9<>res://.godot/imported/flasks_1_4.png-238fd863f9315211b6772b3ecd54b8ea.ctex::
+flasks_2_1.png::CompressedTexture2D::4167712417333507675::1544155386::1782014642::1::::<><><>0<>0<>716e62b8f1d1dee0b1e794bdc825a21c<>res://.godot/imported/flasks_2_1.png-e91e183e5881d93bb23d4eda68da731e.ctex::
+flasks_2_2.png::CompressedTexture2D::1241791550083108272::1544155386::1782014642::1::::<><><>0<>0<>77c8f5fe39a84dd8d203f05a50ef0941<>res://.godot/imported/flasks_2_2.png-a355831475f94f5f3de95dee455d847a.ctex::
+flasks_2_3.png::CompressedTexture2D::9119863597631285094::1544155386::1782014642::1::::<><><>0<>0<>2e9554d8597e31b964d94c5dffed853e<>res://.godot/imported/flasks_2_3.png-d3e9fb58f93dd67fa9e6cb48bda972f2.ctex::
+flasks_2_4.png::CompressedTexture2D::220504259418131900::1544155386::1782014642::1::::<><><>0<>0<>04b56796b53e46b69c7b973b3e52936d<>res://.godot/imported/flasks_2_4.png-078fe885a2e84f7cfa40b98d2349d972.ctex::
+flasks_3_1.png::CompressedTexture2D::1886747342139039288::1544155396::1782014642::1::::<><><>0<>0<>bea7918aeee591e9f53945c43928020e<>res://.godot/imported/flasks_3_1.png-f51328952d06110ff6954a8cc1b05514.ctex::
+flasks_3_2.png::CompressedTexture2D::5590500863414130719::1544155396::1782014642::1::::<><><>0<>0<>013b4ef5c37c2489d5f745e8f5f874a3<>res://.godot/imported/flasks_3_2.png-4d541e6768e099032ffd9ca2c6cb4f4a.ctex::
+flasks_3_3.png::CompressedTexture2D::325952751547659938::1544155396::1782014642::1::::<><><>0<>0<>dd74dc3123eaef8043cb4e4eb0dfee23<>res://.godot/imported/flasks_3_3.png-a05ed846fee80867b9145f895e8a593b.ctex::
+flasks_3_4.png::CompressedTexture2D::2078639796968561251::1544155396::1782014642::1::::<><><>0<>0<>af334c3ab5517e8147ea36f487f171df<>res://.godot/imported/flasks_3_4.png-04acc9a4e60d8a1acf450581acd2ff5f.ctex::
+flasks_4_1.png::CompressedTexture2D::1466270986076535448::1544155404::1782014642::1::::<><><>0<>0<>cd4c57bdb0226bec2e8e98ef8161fbbc<>res://.godot/imported/flasks_4_1.png-b064d62a4186ac72e74e8d67d1346b52.ctex::
+flasks_4_2.png::CompressedTexture2D::1608115712650827361::1544155404::1782014642::1::::<><><>0<>0<>a67285c1e1b31c61d4bae01f58b40472<>res://.godot/imported/flasks_4_2.png-b52ac4a1d8947d83e977be5dab4df3c3.ctex::
+flasks_4_3.png::CompressedTexture2D::5942629310801316124::1544155404::1782014642::1::::<><><>0<>0<>77129e15453d8b9fd1f2db8865f0c025<>res://.godot/imported/flasks_4_3.png-ca9d63693c813d7542db472312f38645.ctex::
+flasks_4_4.png::CompressedTexture2D::5850103051460988780::1544155404::1782014642::1::::<><><>0<>0<>7ff479ce75b94ca9ec0e886fa2dfd0ad<>res://.godot/imported/flasks_4_4.png-b938101e81ac5d9468241ebfd85e2640.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/keys/::1782017655
+keys_1_1.png::CompressedTexture2D::1548733223914981254::1544155710::1782014642::1::::<><><>0<>0<>ffe5580b4f572fd2599702baeb758a46<>res://.godot/imported/keys_1_1.png-4d17171383a64ea9d3996b6a2c9999d9.ctex::
+keys_1_2.png::CompressedTexture2D::3085551389564376638::1544155710::1782014642::1::::<><><>0<>0<>5d9d64cc047ca2dd1e01f682ebf413a1<>res://.godot/imported/keys_1_2.png-c2d340cdb992ef2c74ecc583d47b6cec.ctex::
+keys_1_3.png::CompressedTexture2D::5114946208415607848::1544155710::1782014642::1::::<><><>0<>0<>b6ab6a455a29dd2204b676ceba91d0d6<>res://.godot/imported/keys_1_3.png-4138d039daf219b3b61bf8bd48f8345e.ctex::
+keys_1_4.png::CompressedTexture2D::83483363285585029::1544155710::1782014642::1::::<><><>0<>0<>5304e1aab69c92a842b583ee2f845987<>res://.godot/imported/keys_1_4.png-150888c578e03060041117ea79f58b96.ctex::
+keys_2_1.png::CompressedTexture2D::8046956920897312804::1544155698::1782014642::1::::<><><>0<>0<>65c27468c229369366799b8c815de50e<>res://.godot/imported/keys_2_1.png-c95cbf13d74242e102aaeeabf45fbb25.ctex::
+keys_2_2.png::CompressedTexture2D::2022821514261865002::1544155698::1782014642::1::::<><><>0<>0<>dd4ae617eee80828f0026b9157dfdb23<>res://.godot/imported/keys_2_2.png-fa1c72b17ce35c4caf863f9351486779.ctex::
+keys_2_3.png::CompressedTexture2D::4954982608462810613::1544155698::1782014642::1::::<><><>0<>0<>1fed39644355220807a01d1405a6b868<>res://.godot/imported/keys_2_3.png-8a9319a2a135c2384ac9437886cdd0b9.ctex::
+keys_2_4.png::CompressedTexture2D::6801473809884872684::1544155698::1782014642::1::::<><><>0<>0<>f7918c7cbfd039cfa8b6c87c0e9d5d25<>res://.godot/imported/keys_2_4.png-2405880fbcace436db9fbb8bc88894af.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/mini_box_1/::1782017655
+mini_box_1_1.png::CompressedTexture2D::213880868400474553::1544482060::1782014642::1::::<><><>0<>0<>d6c676d1a78e04af98993bac2c42dea7<>res://.godot/imported/mini_box_1_1.png-65b8d398e690a45bd04718050fc56d34.ctex::
+mini_box_1_2.png::CompressedTexture2D::8517963170828025179::1544482060::1782014642::1::::<><><>0<>0<>2573ebe458aec5ecfb973b274c39ae90<>res://.godot/imported/mini_box_1_2.png-7a0475a2d1f6ee0f90797bd8f84484a5.ctex::
+mini_box_1_3.png::CompressedTexture2D::4081313663933937233::1544482060::1782014642::1::::<><><>0<>0<>8fad389e2ec0a026769ea0fcd49a262e<>res://.godot/imported/mini_box_1_3.png-494eff9e8db1dfeed0bf5fd19ff8bf44.ctex::
+mini_box_1_4.png::CompressedTexture2D::4924891176240361289::1544482060::1782014642::1::::<><><>0<>0<>bbd20345a22aa8495c8cda3f277bbde2<>res://.godot/imported/mini_box_1_4.png-6aeefb4cabb60ce62d874b9e29accdf6.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/mini_box_2/::1782017655
+mini_box_2_1.png::CompressedTexture2D::7022641899765148025::1544482518::1782014642::1::::<><><>0<>0<>da1a55edfcbed9d8e9133d558439971c<>res://.godot/imported/mini_box_2_1.png-8fe1057f613c41ecdae0af5d7b5bc4b2.ctex::
+mini_box_2_2.png::CompressedTexture2D::1162602518185179286::1544482518::1782014642::1::::<><><>0<>0<>4a8a43e9c9e16612b3337ec5db4d947b<>res://.godot/imported/mini_box_2_2.png-35ac2229e9b332d0da9041aa0ba876ce.ctex::
+mini_box_2_3.png::CompressedTexture2D::7095868620271408195::1544482520::1782014642::1::::<><><>0<>0<>f7d1aa93f0ebfe6f04c36623f18bb368<>res://.godot/imported/mini_box_2_3.png-69fd4ba67e991f5d3f97e31a99d6d8a3.ctex::
+mini_box_2_4.png::CompressedTexture2D::3813456334804364509::1544482520::1782014642::1::::<><><>0<>0<>d6c935e9cc988593769c0c8c8b9deb4c<>res://.godot/imported/mini_box_2_4.png-251d08b0b98644da4aab3211bc45c492.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/mini_chest/::1782017655
+mini_chest_1.png::CompressedTexture2D::3581130640221583579::1544483896::1782014642::1::::<><><>0<>0<>3103efd359541c01c607f3a45e364c49<>res://.godot/imported/mini_chest_1.png-294508f61458d3151ae47d429ab6d6f4.ctex::
+mini_chest_2.png::CompressedTexture2D::3426655439044833399::1544483896::1782014642::1::::<><><>0<>0<>453066ef4c00e6ea275f5c52eb68c158<>res://.godot/imported/mini_chest_2.png-c2061c769d84b8313ebc0d8129692862.ctex::
+mini_chest_3.png::CompressedTexture2D::7693665366336015537::1544483896::1782014642::1::::<><><>0<>0<>c38cd112d01b02e604825f9151447618<>res://.godot/imported/mini_chest_3.png-52b0851eac72d34d3a060b222ce7b02d.ctex::
+mini_chest_4.png::CompressedTexture2D::4998220528361757626::1544483896::1782014642::1::::<><><>0<>0<>f4e4f8d172fad5297e5de2c0c158c010<>res://.godot/imported/mini_chest_4.png-775b60dc8b2ec908c7acbe3e31002f75.ctex::
+mini_chest_open_1.png::CompressedTexture2D::707308802313446802::1544483932::1782014642::1::::<><><>0<>0<>5f5a7662d7183bb72025363ee3b10a45<>res://.godot/imported/mini_chest_open_1.png-70426298c671cff79d5b0d215c4f41a8.ctex::
+mini_chest_open_2.png::CompressedTexture2D::8922833400655425::1544483932::1782014642::1::::<><><>0<>0<>bdd236593bd8b22fd617e7ddfa65177a<>res://.godot/imported/mini_chest_open_2.png-e2b8eccc73f46bcc1c3530ec7e7ceec4.ctex::
+mini_chest_open_3.png::CompressedTexture2D::1264302438514896756::1544483932::1782014642::1::::<><><>0<>0<>416cc2bc6c10e769e85f4e30708e3e56<>res://.godot/imported/mini_chest_open_3.png-54a7c837ab40bd1019feafd9a9976614.ctex::
+mini_chest_open_4.png::CompressedTexture2D::7545541297035231336::1544483932::1782014642::1::::<><><>0<>0<>9379c640c73a77f86c38ba2d3b73e88a<>res://.godot/imported/mini_chest_open_4.png-84c031f9e1e1b16fdec9e0322fcc4c72.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/peaks/::1782017655
+peaks_1.png::CompressedTexture2D::7846824472787973651::1544487796::1782014642::1::::<><><>0<>0<>9c13406b5914df6b0ba8af64013a31e4<>res://.godot/imported/peaks_1.png-ee1a4c77e8c209bd5ca35ff4faaba490.ctex::
+peaks_2.png::CompressedTexture2D::3218535210006092359::1544487796::1782014642::1::::<><><>0<>0<>eadb29616e4abdabd432417c36fca0ea<>res://.godot/imported/peaks_2.png-f424c13d08fc47b66186ed2eb93e0201.ctex::
+peaks_3.png::CompressedTexture2D::6556258646360742777::1544487796::1782014642::1::::<><><>0<>0<>360853052245daf134cc93378208823f<>res://.godot/imported/peaks_3.png-e96d95518d25c0b144c0d339eba2829f.ctex::
+peaks_4.png::CompressedTexture2D::4762896413671025502::1544487796::1782014642::1::::<><><>0<>0<>acedb64f010a0d4ec001f4d9e0c51e85<>res://.godot/imported/peaks_4.png-619c9c22d23ae1237a23b59b8559072e.ctex::
+::res://assets/sprites/env/2D Pixel Dungeon Asset Pack/items and trap_animation/torch/::1782017655
+candlestick_1_1.png::CompressedTexture2D::8394546921774262159::1544156508::1782014642::1::::<><><>0<>0<>807395f5997360de87ce139ad2addc68<>res://.godot/imported/candlestick_1_1.png-8a36fefa4a191a547dc42f70a98b889e.ctex::
+candlestick_1_2.png::CompressedTexture2D::2281457928267190428::1544156508::1782014642::1::::<><><>0<>0<>6b7a141aac902e3b34feb73f0e273141<>res://.godot/imported/candlestick_1_2.png-2ca0bbab913e359572786e117ce611ae.ctex::
+candlestick_1_3.png::CompressedTexture2D::1904146478962079379::1544156508::1782014642::1::::<><><>0<>0<>bafc0c733cdd32bae6c5be5d074fd2d0<>res://.godot/imported/candlestick_1_3.png-ff60d14a2f31f4fbed81ff0dbe975e7e.ctex::
+candlestick_1_4.png::CompressedTexture2D::5595866057101913413::1544156508::1782014642::1::::<><><>0<>0<>5405061bfceaabd37dc581ef0e742473<>res://.godot/imported/candlestick_1_4.png-4b5f8d181863f2117249aacc9ce9fba3.ctex::
+candlestick_2_1.png::CompressedTexture2D::6969599199595997669::1544156520::1782014642::1::::<><><>0<>0<>1e4b1911daa7e998efa0d4ded37fdfee<>res://.godot/imported/candlestick_2_1.png-341fefa76a3a27a74f58e35b8473e0b3.ctex::
+candlestick_2_2.png::CompressedTexture2D::3999746574816289023::1544156524::1782014642::1::::<><><>0<>0<>8b03b782afad0ed8fe2a8a2d51db6bb2<>res://.godot/imported/candlestick_2_2.png-683660cac45495228061b1f6a85004e6.ctex::
+candlestick_2_3.png::CompressedTexture2D::8237764378788319822::1544156524::1782014642::1::::<><><>0<>0<>afe59d5c7f02f4d58dd0622bf10b657a<>res://.godot/imported/candlestick_2_3.png-b24f85d3560132954da3575a8e0cfa22.ctex::
+candlestick_2_4.png::CompressedTexture2D::9192608997232573905::1544156524::1782014642::1::::<><><>0<>0<>7ba7e069f1325d583fa737ba09748e22<>res://.godot/imported/candlestick_2_4.png-98f62ddc4e7ae4f892e776a578c3cb9f.ctex::
+side_torch_1.png::CompressedTexture2D::4924370292604827182::1544156048::1782014642::1::::<><><>0<>0<>5420b2196a8c820f457bf4510a050397<>res://.godot/imported/side_torch_1.png-9911de605b6ab853197eaed516f91bb5.ctex::
+side_torch_2.png::CompressedTexture2D::5036553020499613392::1544156048::1782014642::1::::<><><>0<>0<>f73b0d996b9c129fc01c3010e84f3369<>res://.godot/imported/side_torch_2.png-e6f6aa2be916f85c5ef8b5817c7eb3a1.ctex::
+side_torch_3.png::CompressedTexture2D::8819757228265107875::1544156048::1782014642::1::::<><><>0<>0<>4cb09fab0a6e1b5d29f5527e343a3cdd<>res://.godot/imported/side_torch_3.png-ca3052a546f93af749100698390b4d05.ctex::
+side_torch_4.png::CompressedTexture2D::6159309786085948757::1544156048::1782014642::1::::<><><>0<>0<>feaa71b4bdc48aa6f85651be35f1f6fe<>res://.godot/imported/side_torch_4.png-c4d50e283186b2b7fa9af1bb9442cdc6.ctex::
+torch_1.png::CompressedTexture2D::8997351322428197367::1544155908::1782014642::1::::<><><>0<>0<>4e2bf2edc9178fe86c010a3355a725ae<>res://.godot/imported/torch_1.png-ed78c291bcc5c3811f68bc47a014fd31.ctex::
+torch_2.png::CompressedTexture2D::9030414037736354445::1544155908::1782014642::1::::<><><>0<>0<>95a496b546a2199896aaeaf764c1e710<>res://.godot/imported/torch_2.png-601dfa0ab7cb5b4b56caaa44964364fc.ctex::
+torch_3.png::CompressedTexture2D::7401091749362720854::1544155908::1782014642::1::::<><><>0<>0<>09b6ceaaf7935cfa950f210db0016d7a<>res://.godot/imported/torch_3.png-7e0fe99abddcd7fefde746bffb8108ae.ctex::
+torch_4.png::CompressedTexture2D::695161373093256679::1544155910::1782014642::1::::<><><>0<>0<>ca1dfe812b3d5898f4336d92431dfd86<>res://.godot/imported/torch_4.png-bb46220023c5c9800578c7eb38b347b3.ctex::
+::res://scenes/::1782017655
+::res://scenes/enemies/::1782017655
+enemy.tscn::PackedScene::5609936520918291794::1782017392::0::1::::<><><>0<>0<><>::uid://bp2m6cm2xf0so::::res://scripts/enemies/EnemyController.gd<>uid://l7y6m4p1etg0::::res://scripts/core/OneHitHealth.gd<>uid://pibyyqschc8f::::res://scripts/core/Hitbox.gd<>uid://dahhj5wd8bi03::::res://assets/sprites/entities/enemy.png
+rat.tscn::PackedScene::5338641405851950303::1782015594::0::1::::<><><>0<>0<><>::uid://bp2m6cm2xf0so::::res://scripts/enemies/EnemyController.gd<>uid://l7y6m4p1etg0::::res://scripts/core/OneHitHealth.gd<>uid://pibyyqschc8f::::res://scripts/core/Hitbox.gd<>uid://chdq8gru6hc5w::::res://assets/sprites/entities/rat.png
+::res://scenes/levels/::1782017655
+level_1.tscn::PackedScene::7065486426925297243::1782017468::0::1::::<><><>0<>0<><>::uid://p35nu5qgdrom::::res://scenes/player/player.tscn<>uid://cl6q3nea6ceu1::::res://scenes/enemies/enemy.tscn<>uid://xy7lbx6e224g::::res://scenes/ui/hud.tscn<>res://scenes/ui/pausemenu.tscn<>uid://ciccv5otdt8ul::::res://scenes/enemies/rat.tscn<>uid://ridtboeu6l14::::res://scripts/levels/LevelController.gd<>uid://cdjly035ub12i::::res://scripts/levels/ExitZone.gd
+::res://scenes/player/::1782017655
+player.tscn::PackedScene::1112481054334175268::1782017572::0::1::::<><><>0<>0<><>::uid://cgmo8o38q2qy6::::res://scripts/player/PlayerController.gd<>uid://l7y6m4p1etg0::::res://scripts/core/OneHitHealth.gd<>uid://b8afogthbhb6n::::res://scripts/player/WeaponController.gd<>uid://pibyyqschc8f::::res://scripts/core/Hitbox.gd<>res://scenes/weapons/bullet.tscn<>uid://cpa27q74sxi::::res://assets/sprites/entities/player.png<>uid://4jf6lbwkqpki::::res://assets/audio/sfx/gun.mp3<>uid://dru6cgu88ccd1::::res://assets/audio/sfx/sword.mp3<>uid://b76r2tbiux2fi::::res://assets/audio/sfx/parry.mp3
+::res://scenes/ui/::1782017655
+hud.tscn::PackedScene::1665851146742448772::1782017071::0::1::::<><><>0<>0<><>::uid://bms5oxernqt5f::::res://scripts/ui/HUD.gd
+main_menu.tscn::PackedScene::2960908171556240994::1782016387::0::1::::<><><>0<>0<><>::uid://dgajbl68mlbfc::::res://scripts/ui/MainMenu.gd
+pausemenu.tscn::PackedScene::-1::1782014265::0::1::::<><><>0<>0<><>::res://scripts/ui/PauseMenu.gd
+::res://scenes/weapons/::1782017655
+bullet.tscn::PackedScene::-1::1782014228::0::1::::<><><>0<>0<><>::res://scripts/weapons/Bullet.gd
+::res://scripts/::1782017655
+::res://scripts/autoload/::1782017655
+AudioManager.gd::GDScript::4320493066472212504::1782014159::0::1::::<>Node<><>0<>0<><>::
+GameEvents.gd::GDScript::7641179800096590813::1782014159::0::1::::<>Node<><>0<>0<><>::
+GameState.gd::GDScript::4778310198919939361::1782014159::0::1::::<>Node<><>0<>0<><>::
+InputSetup.gd::GDScript::2376339675871063219::1782014159::0::1::::<>Node<><>0<>0<><>::
+ScoreManager.gd::GDScript::5941465226827382905::1782014159::0::1::::<>Node<><>0<>0<><>::
+::res://scripts/core/::1782017655
+Hitbox.gd::GDScript::1069452538747510919::1782014166::0::1::::<>Area2D<><>0<>0<><>::
+OneHitHealth.gd::GDScript::839650611381701265::1782014166::0::1::::OneHitHealth<>Node<><>0<>0<><>::
+::res://scripts/enemies/::1782017655
+EnemyController.gd::GDScript::3495775625989521614::1782017392::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://scripts/levels/::1782017655
+ExitZone.gd::GDScript::5002699401789122830::1782014208::0::1::::<>Area2D<><>0<>0<><>::
+LevelController.gd::GDScript::1209941519301833589::1782016918::0::1::::<>Node<><>0<>0<><>::
+::res://scripts/player/::1782017655
+PlayerController.gd::GDScript::5219656711463962375::1782016249::0::1::::<>CharacterBody2D<><>0<>0<><>::
+WeaponController.gd::GDScript::4702981454637717015::1782014179::0::1::::<>Node2D<><>0<>0<><>::
+::res://scripts/ui/::1782017655
+HUD.gd::GDScript::3267693332826925501::1782016713::0::1::::<>CanvasLayer<><>0<>0<><>::
+MainMenu.gd::GDScript::7580943978797927720::1782014215::0::1::::<>Control<><>0<>0<><>::
+PauseMenu.gd::GDScript::226143528102684433::1782014215::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://scripts/weapons/::1782017655
+Bullet.gd::GDScript::8525230902140930631::1782014179::0::1::::<>Area2D<><>0<>0<><>::
